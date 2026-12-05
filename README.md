@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Adityanand Singh 👋</h1>
 
 **Software Engineer · Full Stack · Cloud & MLOps · GenAI Automation**
-MSc Software Engineering (Saxion University of Applied Sciences, 2026) · Utrecht, Netherlands · open to roles in NL and remote across Europe
+MSc Software Engineering (Saxion University of Applied Sciences, 2026) 
 
 I build systems end to end: React/TypeScript frontends, Java Spring Boot and Python FastAPI backends, PostgreSQL, and AWS infrastructure with Terraform, Docker and CI/CD. I also build ML pipelines and generative AI workflows.
 
